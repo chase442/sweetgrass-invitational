@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sweetgrass-invitational-2027@sweetgrassinvitational.com
-DTSTAMP:20261224T214500Z
-SEQUENCE:0
+DTSTAMP:20261227T160000Z
+SEQUENCE:1
 DTSTART:20270306T140000Z
 DTEND:20270306T190000Z
-SUMMARY:Sweetgrass Invitational (date pending)
-LOCATION:Champions Circle\, Fort Worth (pending)
-DESCRIPTION:4-person scramble\, 8 AM shotgun. Date and course are still pending. https://sweetgrassinvitational.com
+SUMMARY:Sweetgrass Invitational
+LOCATION:Champions Circle\, Fort Worth
+DESCRIPTION:4-person scramble\, 8 AM shotgun. https://sweetgrassinvitational.com
 URL:https://sweetgrassinvitational.com
 END:VEVENT
 END:VCALENDAR
